@@ -6,7 +6,7 @@ enum TokenType {
   LEFT_BRACE, RIGHT_BRACE,
   COMMA, DOT,
   MINUS, PLUS,
-  SEMICOLON, SLASH, START,
+  SEMICOLON, SLASH, START, STAR,
 
   // One or two character tokens
   BANG, BANG_EQUAL,
