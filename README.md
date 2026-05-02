@@ -4,4 +4,4 @@ This is an implementation of the Lox programming language using Java.
 
 I'm still reading the book. Currently at:
 
-https://craftinginterpreters.com/representing-code.html
+https://craftinginterpreters.com/parsing-expressions.html
